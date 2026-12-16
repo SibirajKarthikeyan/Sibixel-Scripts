@@ -4,6 +4,7 @@
 
 
 
+
 [![Version: v1.0.8](https://img.shields.io/badge/Version-v1.0.8-00d2ff.svg)](https://github.com/SibirajKarthikeyan/Sibixel-Scripts/releases)
 [![Platform: Windows 10 | 11](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(64--bit)-0078d4.svg)](#system-requirements)
 [![License: Proprietary](https://img.shields.io/badge/License-Sibixel%20Studio%20Proprietary-1e293b.svg)](LICENSE)
