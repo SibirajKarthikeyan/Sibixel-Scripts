@@ -1,0 +1,34 @@
+name: Feature Request
+description: Suggest a new feature, cleanup utility, or workflow improvement for Sibixel Scripts.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Feature Description
+      description: A clear and concise description of the feature you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Need
+      description: What problem or workflow need does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed Behavior
+      description: How should this feature work in Sibixel Scripts?
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Expected Benefits
+      description: How would this improve the user experience?
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Any other context or examples.

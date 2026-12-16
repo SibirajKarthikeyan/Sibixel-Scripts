@@ -1,0 +1,36 @@
+name: Website Feedback
+description: Report an issue or suggest an improvement for the Sibixel Scripts official website.
+title: "[Website]: "
+labels: ["website"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Website Page or Section
+      placeholder: e.g. Features page, Releases timeline, FAQ
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feedback Category
+      options:
+        - Layout / Responsive Issue
+        - Broken Link or Asset
+        - Content / Typo
+        - Accessibility
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the issue or feedback clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: Expected Improvement
+      description: What would you like to see changed or improved?

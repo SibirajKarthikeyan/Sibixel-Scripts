@@ -25,6 +25,16 @@
         navToggle.focus();
       }
     });
+
+    document.addEventListener("click", (e) => {
+      if (
+        primaryNav.classList.contains("is-open") &&
+        !primaryNav.contains(e.target) &&
+        !navToggle.contains(e.target)
+      ) {
+        setDrawerState(false);
+      }
+    });
   }
 
   // Smooth page transition for internal relative .html links + bfcache restore
