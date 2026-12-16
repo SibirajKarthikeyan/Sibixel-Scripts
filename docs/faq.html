@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ &amp; Support — Sibixel Scripts | Sibixel Studio</title>
+  <meta name="description" content="Frequently asked questions, troubleshooting, and GitHub feedback channels for Sibixel Scripts by Sibixel Studio." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://sibixel-studio.github.io/Sibixel-Scripts/faq.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="FAQ &amp; Support — Sibixel Scripts | Sibixel Studio" />
+  <meta property="og:description" content="Frequently asked questions, troubleshooting, and GitHub feedback channels for Sibixel Scripts." />
+  <meta property="og:url" content="https://sibixel-studio.github.io/Sibixel-Scripts/faq.html" />
+  <meta property="og:image" content="https://sibixel-studio.github.io/Sibixel-Scripts/assets/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="FAQ &amp; Support — Sibixel Scripts | Sibixel Studio" />
+  <meta name="twitter:description" content="Frequently asked questions and support for Sibixel Scripts." />
+  <meta name="twitter:image" content="https://sibixel-studio.github.io/Sibixel-Scripts/assets/og-preview.png" />
+  <link rel="icon" href="./assets/icons/app_icon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="./assets/icons/app_icon.png" />
+  <script>document.documentElement.classList.add('js-enabled');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/pages.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="Sibixel Scripts Home">
+        <img src="./assets/icons/app_icon.png" alt="" class="brand-icon" width="30" height="30" />
+        <span class="brand-text">
+          <span class="brand-name">Sibixel Scripts</span>
+          <span class="brand-studio">by Sibixel Studio</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li><a href="./features.html" class="nav-link">Features</a></li>
+          <li><a href="./download.html" class="nav-link">Download</a></li>
+          <li><a href="./releases.html" class="nav-link">Releases</a></li>
+          <li><a href="./docs.html" class="nav-link">Docs</a></li>
+          <li><a href="./faq.html" class="nav-link is-active" aria-current="page">FAQ</a></li>
+          <li><a href="./about.html" class="nav-link">About</a></li>
+        </ul>
+        <a href="./download.html" class="btn btn-sm btn-primary">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow hero-stagger-1">Support</span>
+        <h1 class="page-title hero-stagger-2">Frequently Asked Questions</h1>
+        <p class="page-lead hero-stagger-3">
+          Verified answers about Sibixel Scripts, Windows compatibility, features, updates, and troubleshooting.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="releases-toolbar">
+          <input
+            type="search"
+            id="faq-search"
+            class="releases-search"
+            placeholder="Search questions or answers…"
+            aria-label="Search FAQ"
+          />
+          <div class="releases-filters" role="group" aria-label="FAQ categories">
+            <button type="button" class="filter-btn is-active" data-faq-cat="all">All</button>
+            <button type="button" class="filter-btn" data-faq-cat="general">General</button>
+            <button type="button" class="filter-btn" data-faq-cat="installation">Installation</button>
+            <button type="button" class="filter-btn" data-faq-cat="features">Features</button>
+            <button type="button" class="filter-btn" data-faq-cat="updates">Updates</button>
+            <button type="button" class="filter-btn" data-faq-cat="settings">Settings &amp; Data</button>
+            <button type="button" class="filter-btn" data-faq-cat="troubleshooting">Troubleshooting</button>
+          </div>
+        </div>
+
+        <div class="releases-count" id="faq-count">Loading questions…</div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <section class="section section-bordered" id="feedback" aria-labelledby="feedback-title">
+      <div class="container">
+        <span class="eyebrow">Feedback &amp; Bug Reporting</span>
+        <h2 id="feedback-title" style="margin:0 0 0.65rem; font-size:1.6rem;">Get in Touch via GitHub</h2>
+        <p style="color:var(--text-secondary); max-width:640px; margin:0 0 1.75rem;">
+          Choose a reporting option below to open the official Sibixel Scripts GitHub Issues page in a new tab.
+        </p>
+
+        <div class="feedback-grid">
+          <article class="panel reveal">
+            <h3>Report a Bug</h3>
+            <p style="margin-bottom:1.1rem;">Found an issue in Sibixel Scripts? Open a new issue on GitHub with steps to reproduce.</p>
+            <a href="https://github.com/sibixel-studio/Sibixel-Scripts/issues/new" class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer">Open Bug Report on GitHub</a>
+          </article>
+
+          <article class="panel reveal">
+            <h3>Suggest a Feature</h3>
+            <p style="margin-bottom:1.1rem;">Have an idea for a new cleanup utility or workflow improvement? Share it on GitHub Issues.</p>
+            <a href="https://github.com/sibixel-studio/Sibixel-Scripts/issues/new" class="btn btn-sm btn-secondary" target="_blank" rel="noopener noreferrer">Open Feature Request</a>
+          </article>
+
+          <article class="panel reveal">
+            <h3>Website Feedback</h3>
+            <p style="margin-bottom:1.1rem;">Spotted a broken link, typo, or layout issue on this website? Let us know via GitHub Issues.</p>
+            <a href="https://github.com/sibixel-studio/Sibixel-Scripts/issues/new" class="btn btn-sm btn-secondary" target="_blank" rel="noopener noreferrer">Submit Website Feedback</a>
+          </article>
+
+          <article class="panel reveal">
+            <h3>General Questions</h3>
+            <p style="margin-bottom:1.1rem;">Browse existing questions or open a general inquiry on the official GitHub Issues tracker.</p>
+            <a href="https://github.com/sibixel-studio/Sibixel-Scripts/issues" class="btn btn-sm btn-secondary" target="_blank" rel="noopener noreferrer">Browse GitHub Issues</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/icons/app_icon.png" alt="" class="footer-brand-icon" width="20" height="20" />
+        <span><strong>Sibixel Scripts</strong></span>
+      </div>
+      <p class="footer-copy">Copyright &copy; 2026 Sibixel Studio. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="./docs.html">Docs</a>
+        <a href="./faq.html">FAQ</a>
+        <a href="./releases.html">Releases</a>
+        <a href="./license.html">License</a>
+        <a href="https://github.com/sibixel-studio/Sibixel-Scripts/issues" target="_blank" rel="noopener noreferrer">Issues</a>
+        <a href="https://github.com/sibixel-studio/Sibixel-Scripts" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/navigation.js" defer></script>
+  <script src="./js/faq.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</body>
+</html>

@@ -86,6 +86,63 @@
     });
   });
 
+  // Reusable Share This Page button in footer
+  const footerLinks = document.querySelector(".footer-links");
+  if (footerLinks && !document.getElementById("share-page-btn")) {
+    const shareBtn = document.createElement("button");
+    shareBtn.type = "button";
+    shareBtn.id = "share-page-btn";
+    shareBtn.className = "btn btn-sm btn-secondary";
+    shareBtn.style.padding = "0.25rem 0.65rem";
+    shareBtn.style.fontSize = "0.8rem";
+    shareBtn.textContent = "Share Page";
+    shareBtn.setAttribute("aria-label", "Share this page");
+
+    shareBtn.addEventListener("click", async () => {
+      const shareUrl = window.location.href;
+      const isHttp = /^https?:$/i.test(window.location.protocol);
+      const shareData = {
+        title: document.title,
+        url: shareUrl,
+      };
+
+      const setFeedback = (msg) => {
+        shareBtn.textContent = msg;
+        setTimeout(() => { shareBtn.textContent = "Share Page"; }, 2000);
+      };
+
+      if (
+        window.isSecureContext &&
+        isHttp &&
+        typeof navigator.share === "function" &&
+        (typeof navigator.canShare !== "function" || navigator.canShare(shareData))
+      ) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (err) {
+          if (err && err.name === "AbortError") {
+            return;
+          }
+        }
+      }
+
+      if (window.isSecureContext && navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        try {
+          await navigator.clipboard.writeText(shareUrl);
+          setFeedback("Link copied");
+          return;
+        } catch {
+          setFeedback("Copy failed");
+          return;
+        }
+      }
+
+      setFeedback("Copy unavailable");
+    });
+    footerLinks.appendChild(shareBtn);
+  }
+
   window.addEventListener(
     "scroll",
     () => {

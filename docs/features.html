@@ -60,74 +60,16 @@
   </header>
 
   <main id="main" class="page-shell">
-    <section class="page-header">
+    <section class="section explorer-section">
       <div class="container">
-        <span class="eyebrow hero-stagger-1">Capabilities</span>
-        <h1 class="page-title hero-stagger-2">Built for Safe, Repeatable Maintenance</h1>
-        <p class="page-lead hero-stagger-3">
-          Extensive built-in cleanup utilities across multiple categories, sequential execution queueing, live console reporting,
-          custom scripts, and built-in auto updates.
-        </p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container features-bento">
-        <article class="panel span-2 reveal">
-          <div class="panel-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <div class="explorer-layout reveal">
+          <div class="explorer-nav" id="explorer-nav" role="tablist" aria-label="Application features"></div>
+          <div class="explorer-stage" id="explorer-stage" role="tabpanel" aria-live="polite">
+            <div class="skeleton skeleton-line" style="width:45%;"></div>
+            <div class="skeleton skeleton-line" style="width:85%;"></div>
+            <div class="skeleton skeleton-line" style="width:70%;"></div>
           </div>
-          <h3>Built-In Cleanup Utilities &amp; Sequential Queue</h3>
-          <p>Organized across system, GPU, creative, 3D, browser, and developer caches. Queue multiple utilities together or group them into reusable Execution Presets.</p>
-        </article>
-
-        <article class="panel reveal">
-          <div class="panel-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
-          </div>
-          <h3>Real-Time Report Console</h3>
-          <p>Stream live <code>stdout</code>/<code>stderr</code> output with clear status results: <code>SUCCESS</code>, <code>NOTHING TO CLEAN</code>, <code>PARTIAL SUCCESS</code>, or <code>FAILED</code>.</p>
-        </article>
-
-        <article class="panel reveal">
-          <div class="panel-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-          </div>
-          <h3>Monitoring &amp; Health Check</h3>
-          <p>Track execution history, review structured reports of cleaned or skipped targets, and check maintenance readiness.</p>
-        </article>
-
-        <article class="panel reveal">
-          <div class="panel-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          </div>
-          <h3>Custom Scripts &amp; Favorites</h3>
-          <p>Create and edit your own scripts in-app and pin frequently used utilities to Favorites for one-click access.</p>
-        </article>
-
-        <article class="panel reveal">
-          <div class="panel-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/></svg>
-          </div>
-          <h3>Dark &amp; Light Themes</h3>
-          <p>Switch between Dark and Light themes with optional animation effects and refined tooltip/toggle responsiveness.</p>
-        </article>
-
-        <article class="panel reveal">
-          <div class="panel-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <h3>UAC Elevation Awareness</h3>
-          <p>Detects administrator privilege status and supports elevated execution for system services and registry maintenance.</p>
-        </article>
-
-        <article class="panel span-2 reveal">
-          <div class="panel-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-          </div>
-          <h3>Backup, User Data Migration, Auto Update &amp; Uninstall Preferences</h3>
-          <p>Export/restore settings, store user data in <code>Documents</code>, stay current with Auto Update, and choose Complete Uninstall or Keep User Preferences.</p>
-        </article>
+        </div>
       </div>
     </section>
   </main>
@@ -141,6 +83,7 @@
       <p class="footer-copy">Copyright &copy; 2026 Sibixel Studio. All rights reserved.</p>
       <div class="footer-links">
         <a href="./docs.html">Docs</a>
+        <a href="./faq.html">FAQ</a>
         <a href="./releases.html">Releases</a>
         <a href="./license.html">License</a>
         <a href="https://github.com/sibixel-studio/Sibixel-Scripts/issues" target="_blank" rel="noopener noreferrer">Issues</a>
@@ -150,6 +93,7 @@
   </footer>
 
   <script src="./js/navigation.js" defer></script>
+  <script src="./js/features.js" defer></script>
   <script src="./js/main.js" defer></script>
 </body>
 </html>
