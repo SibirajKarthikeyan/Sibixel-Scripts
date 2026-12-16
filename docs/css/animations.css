@@ -1,0 +1,145 @@
+/* Page Entrance & Exit Transitions */
+.page-shell {
+  animation: page-enter 0.34s var(--ease) both;
+}
+
+.page-shell.is-leaving {
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Subtle AMOLED Ambient Lighting & Continuous Loops */
+.hero-glow {
+  position: absolute;
+  top: -160px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 760px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(0, 120, 212, 0.1) 0%, rgba(0, 210, 255, 0.03) 45%, transparent 72%);
+  pointer-events: none;
+  z-index: 0;
+  animation: ambient-drift 12s ease-in-out infinite alternate;
+}
+
+@keyframes ambient-drift {
+  0% {
+    transform: translateX(-50%) translateY(0) scale(1);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateX(-48%) translateY(12px) scale(1.05);
+    opacity: 1;
+  }
+}
+
+.badge-dot {
+  animation: pulse-dot 2.6s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(0.8);
+  }
+}
+
+.hero-identity-icon {
+  animation: icon-float 5s ease-in-out infinite;
+}
+
+.release-card {
+  animation: hero-enter 0.42s var(--ease) both;
+}
+
+@keyframes icon-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+/* Staggered Hero Entrance */
+.hero-stagger-1,
+.hero-stagger-2,
+.hero-stagger-3,
+.hero-stagger-4 {
+  animation: hero-enter 0.55s var(--ease) both;
+}
+
+.hero-stagger-1 { animation-delay: 0.04s; }
+.hero-stagger-2 { animation-delay: 0.1s; }
+.hero-stagger-3 { animation-delay: 0.16s; }
+.hero-stagger-4 { animation-delay: 0.22s; }
+
+@keyframes hero-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scroll Reveal (Progressive Enhancement) */
+.js-enabled .reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.45s var(--ease), transform 0.45s var(--ease);
+}
+
+.js-enabled .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .page-shell,
+  .hero-glow,
+  .badge-dot,
+  .hero-identity-icon,
+  .release-card,
+  .hero-stagger-1,
+  .hero-stagger-2,
+  .hero-stagger-3,
+  .hero-stagger-4 {
+    animation: none !important;
+  }
+  .page-shell.is-leaving {
+    transition: none;
+    transform: none;
+  }
+  .js-enabled .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .btn:hover,
+  .btn:active,
+  .panel:hover {
+    transform: none;
+  }
+}

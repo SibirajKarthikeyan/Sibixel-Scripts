@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation — Sibixel Scripts | Sibixel Studio</title>
+  <meta name="description" content="Official documentation for Sibixel Scripts: installation, running cleanup scripts, execution queue, presets, custom scripts, monitoring, backup, updates, and troubleshooting." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://sibixel-studio.github.io/Sibixel-Scripts/docs.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Documentation — Sibixel Scripts | Sibixel Studio" />
+  <meta property="og:description" content="Official documentation for Sibixel Scripts: installation, running cleanup scripts, execution queue, presets, custom scripts, monitoring, backup, updates, and troubleshooting." />
+  <meta property="og:url" content="https://sibixel-studio.github.io/Sibixel-Scripts/docs.html" />
+  <meta property="og:image" content="https://sibixel-studio.github.io/Sibixel-Scripts/assets/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Documentation — Sibixel Scripts | Sibixel Studio" />
+  <meta name="twitter:description" content="Official user guide and documentation for Sibixel Scripts." />
+  <meta name="twitter:image" content="https://sibixel-studio.github.io/Sibixel-Scripts/assets/og-preview.png" />
+  <link rel="icon" href="./assets/icons/app_icon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="./assets/icons/app_icon.png" />
+  <script>document.documentElement.classList.add('js-enabled');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/pages.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="Sibixel Scripts Home">
+        <img src="./assets/icons/app_icon.png" alt="" class="brand-icon" width="32" height="32" />
+        <span class="brand-text">
+          <span class="brand-name">Sibixel Scripts</span>
+          <span class="brand-studio">by Sibixel Studio</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li><a href="./features.html" class="nav-link">Features</a></li>
+          <li><a href="./download.html" class="nav-link">Download</a></li>
+          <li><a href="./releases.html" class="nav-link">Releases</a></li>
+          <li><a href="./docs.html" class="nav-link is-active" aria-current="page">Docs</a></li>
+          <li><a href="./about.html" class="nav-link">About</a></li>
+        </ul>
+        <a href="./download.html" class="btn btn-sm btn-primary">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow hero-stagger-1">Documentation</span>
+        <h1 class="page-title hero-stagger-2">Sibixel Scripts User Guide</h1>
+        <p class="page-lead hero-stagger-3">
+          Everything you need to install, configure, run, and maintain Sibixel Scripts on Windows 10 and Windows 11.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container docs-layout">
+        <aside class="docs-sidebar" aria-label="Documentation contents">
+          <h2 class="docs-sidebar-title">Contents</h2>
+          <ul class="docs-toc">
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#system-requirements">System Requirements</a></li>
+            <li><a href="#installation">Installation</a></li>
+            <li><a href="#getting-started">Getting Started</a></li>
+            <li><a href="#running-cleanup-scripts">Running Cleanup Scripts</a></li>
+            <li><a href="#execution-queue">Execution Queue</a></li>
+            <li><a href="#presets">Presets</a></li>
+            <li><a href="#custom-scripts">Custom Scripts</a></li>
+            <li><a href="#favorites">Favorites</a></li>
+            <li><a href="#monitoring-reports">Monitoring &amp; Reports</a></li>
+            <li><a href="#backup-restore">Backup &amp; Restore</a></li>
+            <li><a href="#updates">Updates</a></li>
+            <li><a href="#uninstallation">Uninstallation</a></li>
+            <li><a href="#troubleshooting">Troubleshooting</a></li>
+          </ul>
+        </aside>
+
+        <div class="docs-content">
+          <article class="doc-section reveal" id="introduction">
+            <h2>Introduction</h2>
+            <p>
+              <strong>Sibixel Scripts</strong> is a desktop utility suite developed by <strong>Sibixel Studio</strong> for Microsoft Windows.
+              It brings together built-in system maintenance, cache cleanup, and configuration scripts inside a modern,
+              responsive interface—eliminating repetitive manual folder hunting and command-line work.
+            </p>
+          </article>
+
+          <article class="doc-section reveal" id="system-requirements">
+            <h2>System Requirements</h2>
+            <ul>
+              <li><strong>Operating System:</strong> Windows 10 or Windows 11 (64-bit)</li>
+              <li><strong>Privileges:</strong> Administrator privileges (required for system service and registry maintenance)</li>
+              <li><strong>Storage:</strong> Minimal disk space for installation and local logs/reports</li>
+            </ul>
+          </article>
+
+          <article class="doc-section reveal" id="installation">
+            <h2>Installation</h2>
+            <ol>
+              <li>Download the latest <strong>Sibixel Scripts Setup</strong> installer from the <a href="./download.html">Download</a> page.</li>
+              <li>Run <code>Sibixel Scripts Setup.exe</code>.</li>
+              <li>Review and accept the <strong>Sibixel Studio Proprietary Software License</strong> agreement in the installer.</li>
+              <li>Choose your installation directory and optional desktop shortcut, then complete the installation.</li>
+              <li>Launch <strong>Sibixel Scripts</strong> and accept the first-launch <strong>License &amp; Rules</strong> prompt to begin.</li>
+            </ol>
+          </article>
+
+          <article class="doc-section reveal" id="getting-started">
+            <h2>Getting Started</h2>
+            <ol>
+              <li><strong>Launch Sibixel Scripts</strong> (approve the Windows UAC prompt if requested).</li>
+              <li><strong>Browse or Search:</strong> Select a category from the sidebar or use the search/command palette to find a utility.</li>
+              <li><strong>Run or Queue:</strong> Click a utility to run it immediately, or queue multiple utilities using Execution Presets.</li>
+              <li><strong>Review Output:</strong> Watch real-time progress in the Report Console and review the final status.</li>
+              <li><strong>Customize:</strong> Pin Favorites, add Custom Scripts, or adjust Theme and Animation settings in <strong>Settings</strong>.</li>
+            </ol>
+          </article>
+
+          <article class="doc-section reveal" id="running-cleanup-scripts">
+            <h2>Running Cleanup Scripts</h2>
+            <p>
+              Select any of the 9 categories (System Utilities, Clean, Graphics &amp; Shaders, Creative Applications, 3D Applications,
+              Game Development, Web Browsers, Cloud &amp; Sync, or Development) and click a utility to execute it immediately.
+            </p>
+          </article>
+
+          <article class="doc-section reveal" id="execution-queue">
+            <h2>Execution Queue</h2>
+            <p>
+              Instead of running utilities one by one, you can queue multiple scripts together and execute them sequentially
+              with live progress tracking in the Report Console.
+            </p>
+          </article>
+
+          <article class="doc-section reveal" id="presets">
+            <h2>Presets</h2>
+            <p>
+              Execution Presets allow you to group multiple cleanup utilities into reusable workflows. Select a preset,
+              review the queued scripts, and run them together.
+            </p>
+          </article>
+
+          <article class="doc-section reveal" id="custom-scripts">
+            <h2>Custom Scripts</h2>
+            <p>
+              Create, edit, and manage your own maintenance scripts directly within Sibixel Scripts alongside the built-in utilities.
+            </p>
+          </article>
+
+          <article class="doc-section reveal" id="favorites">
+            <h2>Favorites</h2>
+            <p>
+              Star any built-in or custom script to keep it pinned to Favorites for quick one-click access.
+            </p>
+          </article>
+
+          <article class="doc-section reveal" id="monitoring-reports">
+            <h2>Monitoring &amp; Reports</h2>
+            <ul>
+              <li><strong>Live Console Output:</strong> Streams real-time <code>stdout</code>/<code>stderr</code> progress and results for every executed script.</li>
+              <li><strong>Execution Reports:</strong> Summarizes cleaned items, skipped/empty targets, and any errors encountered (<code>SUCCESS</code>, <code>NOTHING TO CLEAN</code>, <code>PARTIAL SUCCESS</code>, or <code>FAILED</code>).</li>
+              <li><strong>Health Check:</strong> Provides quick visibility into system status and maintenance readiness.</li>
+            </ul>
+          </article>
+
+          <article class="doc-section reveal" id="backup-restore">
+            <h2>Backup &amp; Restore</h2>
+            <p>
+              Export and restore your application settings, presets, and custom scripts. User data is migrated to and stored
+              in your Windows <code>Documents</code> folder for straightforward backup and portability.
+            </p>
+          </article>
+
+          <article class="doc-section reveal" id="updates">
+            <h2>Updates</h2>
+            <p>
+              Sibixel Scripts includes built-in <strong>Auto Update</strong> support to keep your installation up to date with
+              the latest public releases from Sibixel Studio.
+            </p>
+          </article>
+
+          <article class="doc-section reveal" id="uninstallation">
+            <h2>Uninstallation</h2>
+            <p>
+              When uninstalling Sibixel Scripts, you can choose between <strong>Complete Uninstall</strong> (removing all
+              application files and preferences) or <strong>Keep User Preferences</strong> (preserving your settings, presets, and custom scripts).
+            </p>
+          </article>
+
+          <article class="doc-section reveal" id="troubleshooting">
+            <h2>Troubleshooting</h2>
+            <ul>
+              <li><strong>Elevation Required:</strong> If a system service or registry utility reports insufficient permissions, ensure you approve the Windows UAC prompt so Sibixel Scripts runs with Administrator privileges.</li>
+              <li><strong>Target Already Clean:</strong> A <code>NOTHING TO CLEAN</code> status indicates the target cache folder was already empty or not present on your system.</li>
+              <li><strong>Themes &amp; UI:</strong> You can switch between Dark and Light themes or toggle animation effects in <strong>Settings</strong>.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/icons/app_icon.png" alt="" class="footer-brand-icon" width="22" height="22" />
+        <span><strong>Sibixel Scripts</strong></span>
+      </div>
+      <p class="footer-copy">Copyright &copy; 2026 Sibixel Studio. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="./docs.html">Docs</a>
+        <a href="./releases.html">Releases</a>
+        <a href="./license.html">License</a>
+        <a href="https://github.com/sibixel-studio/Sibixel-Scripts/issues" target="_blank" rel="noopener noreferrer">Issues</a>
+        <a href="https://github.com/sibixel-studio/Sibixel-Scripts" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/navigation.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</body>
+</html>

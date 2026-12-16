@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sibixel-studio.github.io/Sibixel-Scripts/sitemap.xml

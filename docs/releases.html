@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Releases — Sibixel Scripts | Sibixel Studio</title>
+  <meta name="description" content="Complete public release history, changelogs, and installer downloads for Sibixel Scripts by Sibixel Studio." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://sibixel-studio.github.io/Sibixel-Scripts/releases.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Releases — Sibixel Scripts | Sibixel Studio" />
+  <meta property="og:description" content="Complete public release history, changelogs, version comparison, and installer downloads for Sibixel Scripts." />
+  <meta property="og:url" content="https://sibixel-studio.github.io/Sibixel-Scripts/releases.html" />
+  <meta property="og:image" content="https://sibixel-studio.github.io/Sibixel-Scripts/assets/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Releases — Sibixel Scripts | Sibixel Studio" />
+  <meta name="twitter:description" content="Complete public release history and changelogs for Sibixel Scripts." />
+  <meta name="twitter:image" content="https://sibixel-studio.github.io/Sibixel-Scripts/assets/og-preview.png" />
+  <link rel="icon" href="./assets/icons/app_icon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="./assets/icons/app_icon.png" />
+  <script>document.documentElement.classList.add('js-enabled');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/pages.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="Sibixel Scripts Home">
+        <img src="./assets/icons/app_icon.png" alt="" class="brand-icon" width="30" height="30" />
+        <span class="brand-text">
+          <span class="brand-name">Sibixel Scripts</span>
+          <span class="brand-studio">by Sibixel Studio</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li><a href="./features.html" class="nav-link">Features</a></li>
+          <li><a href="./download.html" class="nav-link">Download</a></li>
+          <li><a href="./releases.html" class="nav-link is-active" aria-current="page">Releases</a></li>
+          <li><a href="./docs.html" class="nav-link">Docs</a></li>
+          <li><a href="./about.html" class="nav-link">About</a></li>
+        </ul>
+        <a href="./download.html" class="btn btn-sm btn-primary">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow hero-stagger-1">Release History</span>
+        <h1 class="page-title hero-stagger-2">Complete Public Changelog</h1>
+        <p class="page-lead hero-stagger-3">
+          Every public release of Sibixel Scripts retrieved directly from the GitHub Releases API, newest to oldest.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="latest-release-highlight" hidden></div>
+
+        <div class="releases-toolbar">
+          <input
+            type="search"
+            id="releases-search"
+            class="releases-search"
+            placeholder="Search versions or release notes…"
+            aria-label="Search releases"
+          />
+          <div class="releases-filters" role="group" aria-label="Filter releases">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="stable">Stable</button>
+            <button type="button" class="filter-btn" data-filter="prerelease">Prerelease</button>
+            <button type="button" class="filter-btn" id="toggle-compare-btn" aria-expanded="false">Compare Versions</button>
+          </div>
+        </div>
+
+        <div class="compare-panel" id="compare-panel" hidden>
+          <div class="compare-controls">
+            <label for="compare-a" style="font-size:0.86rem; color:var(--text-secondary);">Compare</label>
+            <select id="compare-a" class="compare-select" aria-label="First release to compare"></select>
+            <span style="font-size:0.86rem; color:var(--text-muted);">with</span>
+            <select id="compare-b" class="compare-select" aria-label="Second release to compare"></select>
+            <button type="button" class="btn btn-sm btn-secondary" id="compare-close-btn">Close</button>
+          </div>
+          <div class="compare-grid" id="compare-grid"></div>
+        </div>
+
+        <div class="releases-count" id="releases-count">Loading releases…</div>
+
+        <div class="release-timeline" id="release-timeline" aria-live="polite">
+          <div class="state-box">
+            <div class="skeleton skeleton-line" style="width:40%; margin:0 auto 0.75rem;"></div>
+            <div class="skeleton skeleton-line" style="width:70%; margin:0 auto;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/icons/app_icon.png" alt="" class="footer-brand-icon" width="20" height="20" />
+        <span><strong>Sibixel Scripts</strong></span>
+      </div>
+      <p class="footer-copy">Copyright &copy; 2026 Sibixel Studio. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="./docs.html">Docs</a>
+        <a href="./releases.html">Releases</a>
+        <a href="./license.html">License</a>
+        <a href="https://github.com/sibixel-studio/Sibixel-Scripts/issues" target="_blank" rel="noopener noreferrer">Issues</a>
+        <a href="https://github.com/sibixel-studio/Sibixel-Scripts" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/navigation.js" defer></script>
+  <script src="./js/releases.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
