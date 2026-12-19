@@ -1,4 +1,20 @@
 {
   "schema_version": 1,
-  "themes": []
+  "themes": [
+    {
+      "id": "doomsday",
+      "name": "Avengers Doomsday",
+      "version": "1.0.0",
+      "description": "Doomsday-inspired emerald-green UI theme with Rajdhani & IBM Plex Mono typography and Doctor Doom CMD-style execution console.",
+      "author": "Sibixel Studio",
+      "download_url": "https://raw.githubusercontent.com/sibixel-studio/Sibixel-Scripts/main/market/themes/Doomsday.zip",
+      "sha256": "8f583bec5d3e6287f835a1192efab7b7eb94209de1e3908251dd416bb4fe172e",
+      "tags": [
+        "dark",
+        "emerald",
+        "doomsday",
+        "animated"
+      ]
+    }
+  ]
 }
