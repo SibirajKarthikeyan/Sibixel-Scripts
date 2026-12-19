@@ -288,6 +288,24 @@
       "type": "builtin",
       "description": "Runs the pnpm Store Prune maintenance utility.",
       "file": "scripts/pnpm Store Prune.bat"
+    },
+    {
+      "id": "windows-hibernation-enable",
+      "name": "Windows Hibernation Enable",
+      "version": "1.0.0",
+      "type": "extra",
+      "description": "Enables Windows Hibernation using the built-in Windows powercfg utility. Requires administrator privileges.",
+      "file": "scripts/extra/Windows Hibernation Enable.bat",
+      "requires_admin": true
+    },
+    {
+      "id": "windows-hibernation-disable",
+      "name": "Windows Hibernation Disable",
+      "version": "1.0.0",
+      "type": "extra",
+      "description": "Disables Windows Hibernation using the built-in Windows powercfg utility, removes the hibernation file, and makes Fast Startup unavailable. Requires administrator privileges.",
+      "file": "scripts/extra/Windows Hibernation Disable.bat",
+      "requires_admin": true
     }
   ]
 }
